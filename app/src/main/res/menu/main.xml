@@ -9,4 +9,11 @@
         app:showAsAction="never">
     </item>
 
+    <item
+        android:id="@+id/action_chekout"
+        android:icon="@drawable/ic_action_cart"
+        android:title="@string/action_chekout"
+        app:showAsAction="ifRoom">
+    </item>
+
 </menu>
