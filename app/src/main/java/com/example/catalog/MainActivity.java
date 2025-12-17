@@ -42,7 +42,7 @@ public class MainActivity extends AppCompatActivity
     }
 
 
-    // ✅ Método corrigido
+    // Método corrigido
     private Intent getShareIntent() {
         Intent intent = new Intent(Intent.ACTION_SEND);
         intent.setType("text/plain");
