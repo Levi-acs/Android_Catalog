@@ -2,18 +2,57 @@
 <menu xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:app="http://schemas.android.com/apk/res-auto">
 
-    <item
-        android:id="@+id/action_settings"
-        android:orderInCategory="100"
-        android:title="@string/action_settings"
-        app:showAsAction="never">
-    </item>
 
+    
     <item
         android:id="@+id/action_chekout"
         android:icon="@drawable/ic_action_cart"
-        android:title="@string/action_chekout"
+        android:title="@string/action_checkout"
         app:showAsAction="ifRoom">
     </item>
 
+    <item
+        android:id="@+id/action_search"
+        android:icon="@drawable/ic_action_search"
+        android:title="@string/action_search"
+        app:actionViewClass="com.google.android.material.search.SearchView"
+        app:showAsAction="ifRoom|collapseActionView">
+    </item>
+
+    <item
+        android:id="@+id/action_share"
+        android:icon="@drawable/ic_action_share"
+        android:title="@string/action_share"
+        app:actionProviderClass="androidx.appcompat.widget.ShareActionProvider"
+        app:showAsAction="ifRoom">
+    </item>
+
+    <item
+        android:id="@+id/action_filter"
+        android:icon="@drawable/ic_action_filter"
+        android:title="@string/action_filter"
+        app:showAsAction="ifRoom">
+        <menu>
+            <group android:checkableBehavior="all">
+                <item
+                    android:id="@+id/action_filter_android"
+                    android:title="@string/filter_android">
+                </item>
+
+                <item
+                    android:id="@+id/action_filter_mobile"
+                    android:title="@string/filter_mobile">
+                </item>
+
+                <item
+                    android:id="@+id/action_filter_java"
+                    android:title="@string/filter_java">
+                </item>
+
+            </group>
+
+        </menu>
+    </item>
 </menu>
+
+
