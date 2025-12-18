@@ -1,9 +1,15 @@
-<resources xmlns:tools="http://schemas.android.com/tools">
-    <!-- Base application theme. -->
-    <style name="Base.Theme.Catalog" parent="Theme.AppCompat.Light.DarkActionBar">
-        <!-- Customize your light theme here. -->
-        <!-- <item name="colorPrimary">@color/my_light_primary</item> -->
+<resources>
+
+    <style name="Theme.Catalog" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <!-- Cor da Toolbar -->
+        <item name="colorPrimary">#808080</item>
+
+        <!-- Cor da StatusBar -->
+        <item name="colorPrimaryDark">#000000</item>
+        <item name="android:statusBarColor">#6200EE</item>
+
+        <!-- Ícones claros na status bar -->
+        <item name="android:windowLightStatusBar">false</item>
     </style>
 
-    <style name="Theme.Catalog" parent="Base.Theme.Catalog" />
 </resources>

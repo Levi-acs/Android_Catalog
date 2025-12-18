@@ -12,6 +12,25 @@
     <string name="top_sellers">Top Sellers</string>
     <string name="new_arrivals">New Arrivals</string>
     <string name="off">10% Off</string>
+    <string name="drawer_open">Catalog</string>
+    <string name="drawer_close">Catalog</string>
+
     <string name="results_found">Results found: <b>%s</b></string>
     <string name="results_not_found">Results not found: <b>%s</b></string>
+
+
+
+    <string-array name="drawer_options">
+        <item>Front-End</item>
+        <item>games</item>
+        <item>java</item>
+        <item>Mobile</item>
+        <item>Back-end</item>
+    </string-array>
+
+    <string-array name="spinner_options">
+        <item>Top Seller</item>
+        <item>New Arrivals</item>
+        <item>10% Off </item>
+    </string-array>
 </resources>
