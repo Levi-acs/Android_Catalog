@@ -29,6 +29,10 @@
             android:name=".DrawerActivity"
             android:exported="true"/>
 
+        <activity android:name=".SpinnerActivity"
+            android:exported="true">
+        </activity>
+
     </application>
 
 </manifest>
