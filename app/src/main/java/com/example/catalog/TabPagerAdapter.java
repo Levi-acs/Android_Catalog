@@ -2,25 +2,26 @@ package com.example.catalog;
 
 import androidx.annotation.NonNull;
 import androidx.fragment.app.Fragment;
-import androidx.fragment.app.FragmentActivity;
-import androidx.viewpager2.adapter.FragmentStateAdapter;
+import androidx.fragment.app.FragmentManager;
+import androidx.fragment.app.FragmentPagerAdapter;
 
-public class TabPagerAdapter extends FragmentStateAdapter {
+@SuppressWarnings("deprecation")
+public class TabPagerAdapter extends FragmentPagerAdapter {
 
     private static final int NUM_TABS = 3;
 
-    public TabPagerAdapter(@NonNull FragmentActivity activity) {
-        super(activity);
+    public TabPagerAdapter(@NonNull FragmentManager fm) {
+        super(fm, BEHAVIOR_RESUME_ONLY_CURRENT_FRAGMENT);
     }
 
     @NonNull
     @Override
-    public Fragment createFragment(int position) {
+    public Fragment getItem(int position) {
         return new SimpleFragment(position);
     }
 
     @Override
-    public int getItemCount() {
+    public int getCount() {
         return NUM_TABS;
     }
 }

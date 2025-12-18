@@ -9,6 +9,9 @@
     <string name="filter_android">Android</string>
     <string name="filter_mobile">Mobile</string>
     <string name="filter_java">Java</string>
+    <string name="top_sellers">Top Sellers</string>
+    <string name="new_arrivals">New Arrivals</string>
+    <string name="off">10% Off</string>
     <string name="results_found">Results found: <b>%s</b></string>
     <string name="results_not_found">Results not found: <b>%s</b></string>
 </resources>

@@ -2,12 +2,16 @@ package com.example.catalog;
 
 import android.os.Bundle;
 
+import androidx.appcompat.app.ActionBar;
 import androidx.appcompat.app.AppCompatActivity;
-import androidx.viewpager2.widget.ViewPager2;
+import androidx.fragment.app.FragmentManager;
+import androidx.viewpager.widget.ViewPager;
 
+@SuppressWarnings("deprecation")
 public class TabActivity extends AppCompatActivity {
 
-    private ViewPager2 viewPager;
+    private ViewPager viewPager;
+    private ActionBar actionBar;
 
     @Override
     protected void onCreate(Bundle savedInstanceState) {
@@ -16,7 +20,38 @@ public class TabActivity extends AppCompatActivity {
 
         viewPager = findViewById(R.id.pager);
 
-        TabPagerAdapter pagerAdapter = new TabPagerAdapter(this);
+        FragmentManager fm = getSupportFragmentManager();
+        TabPagerAdapter pagerAdapter = new TabPagerAdapter(fm);
         viewPager.setAdapter(pagerAdapter);
+
+        actionBar = getSupportActionBar();
+        if (actionBar == null) return;
+
+        actionBar.setNavigationMode(ActionBar.NAVIGATION_MODE_TABS);
+
+        SimpleTabListener listener = new SimpleTabListener(viewPager);
+
+        actionBar.addTab(
+                actionBar.newTab()
+                        .setText(R.string.top_sellers)
+                        .setTabListener(listener));
+
+        actionBar.addTab(
+                actionBar.newTab()
+                        .setText(R.string.new_arrivals)
+                        .setTabListener(listener));
+
+        actionBar.addTab(
+                actionBar.newTab()
+                        .setText(R.string.off)
+                        .setTabListener(listener));
+
+        viewPager.addOnPageChangeListener(
+                new ViewPager.SimpleOnPageChangeListener() {
+                    @Override
+                    public void onPageSelected(int position) {
+                        actionBar.setSelectedNavigationItem(position);
+                    }
+                });
     }
 }
